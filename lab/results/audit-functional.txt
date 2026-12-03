@@ -1,0 +1,6 @@
+PASS: duplicate content embedded once within a batch
+PASS: unchanged rerun makes zero embed calls
+PASS: changed content adds one vector, preserves input
+PASS: changed model creates a separate key
+PASS: empty batch preserves previous embeddings
+PASS: manifest uses table and integer snapshot/dimension

@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-03T18:30:54.085275+07:00",
+  "base_commit": "928a42e5b4e957af73319e24a3b80dc112491c88",
+  "state": "working tree; no submission commit created by this script",
+  "python": "3.11.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "pytest": "8.4.2",
+  "sha256": {
+    "lab/src/template.py": "3f3873fb3c0ab71b96224390eed222ad880c78d9c459c76c112473888c28eb53",
+    "lab/results/reproduce.py": "7b16569dfa247fd7f037dea075202576fb2d10d8938e9519989ed3f822f953ca",
+    "lab/results/audit-functional.txt": "76acd0e61911c8c15e939e6a0e9ca8f8f0e6d462c5abf73c693198d1f162a1b7",
+    "lab/results/frozen.txt": "d22a46663a2726c62c5847376abe605256eccd73464841ea12db55745a516acd",
+    "lab/results/observations.json": "60a36526508844ced4e3f110a67eef30e1a41920e71f3b90631a43697f924008",
+    "lab/results/pytest-all.txt": "ff5b6ed08ce4c1ec73ccc887248e18a7a02e26d6b36e42749120423c5080e332",
+    "lab/results/pytest-core.txt": "dea4693c722c9b43c12ee278f35cf282bf7caafb05ca5b3d52fd2da36ce674c3",
+    "lab/results/pytest-edge.txt": "d9ece5d935c69c403a56410c8d9b7e9baf69159ee0e849000115fdfe0bcf343e",
+    "lab/results/pytest-stretch.txt": "97711927cc73f4a82444a2bed57b5f2dcb420bb61f3736df94e9c35fa32e0090",
+    "lab/results/run_manifest.json": "5c94b1865817cc1894fe8a2e8e7fcb764d331d71caeb8098e6c053679d416a2b",
+    "lab/results/smoke.txt": "975896d416edfc818b6eb62fd3e7b4c90851851194d9b45b235d3820cf2dc31b"
+  }
+}
